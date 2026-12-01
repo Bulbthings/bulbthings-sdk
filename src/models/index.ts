@@ -31,3 +31,4 @@ export * from './path';
 export * from './grant';
 export * from './environment';
 export * from './acknowledgement';
+export * from './usage-meter';
