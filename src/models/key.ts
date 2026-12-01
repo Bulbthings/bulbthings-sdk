@@ -2,6 +2,7 @@ import { Attribute } from '../decorators/attribute';
 import { JsonApiModelConfig } from '../decorators/json-api-model';
 import { Relation } from '../decorators/relation';
 import { Account } from './account';
+import { Company } from './company';
 import { JsonApiModel } from './jsonapi-model';
 
 @JsonApiModelConfig({
@@ -10,6 +11,9 @@ import { JsonApiModel } from './jsonapi-model';
 export class Key extends JsonApiModel<Key> {
     @Attribute()
     accountId?: string;
+
+    @Attribute()
+    companyId?: string;
 
     @Attribute()
     label?: string;
@@ -45,4 +49,7 @@ export class Key extends JsonApiModel<Key> {
 
     @Relation('BelongsTo', () => Account)
     account?: Account;
+
+    @Relation('BelongsTo', () => Company)
+    company?: Company;
 }
