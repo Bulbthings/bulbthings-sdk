@@ -34,6 +34,7 @@ import {
     Unit,
     UnitSetting,
     UnitType,
+    UsageMeter,
 } from './models';
 import { AuthenticationResource } from './resources/authentication-resource';
 import { CacheResource } from './resources/cache-resource';
@@ -95,6 +96,7 @@ export class Bulbthings {
     units = new ReadonlyResource<Unit>(this, Unit);
     unitTypes = new ReadonlyResource<UnitType>(this, UnitType);
     unitSettings = new Resource<UnitSetting>(this, UnitSetting);
+    usageMeters = new ReadonlyResource<UsageMeter>(this, UsageMeter);
 
     // Options
     options: BulbthingsOptions = {
