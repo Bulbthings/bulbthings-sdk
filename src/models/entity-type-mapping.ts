@@ -38,6 +38,10 @@ export class EntityTypeMapping extends JsonApiModel<EntityTypeMapping> {
     @Attribute()
     meta?: {
         /**
+         * For attribute type mappings, override the `attributeType.schema.description` value (the field's help text) for this entity type
+         */
+        description?: string;
+        /**
          * Use this attribute when previewing an entity.
          */
         displayInPreview?: boolean;
