@@ -32,6 +32,10 @@ export class AttributeType extends JsonApiModel<AttributeType> {
         };
         display?: {
             icon?: {
+                /**
+                 * Icon color, overriding `style.color` for the icon only
+                 */
+                color?: string;
                 fontAwesome?: string[] | string;
             };
             numberFormat?: {
@@ -40,6 +44,13 @@ export class AttributeType extends JsonApiModel<AttributeType> {
             };
             ranges?: {
                 displayValue?: any;
+                icon?: {
+                    /**
+                     * Icon color, overriding `style.color` for the icon only
+                     */
+                    color?: string;
+                    fontAwesome?: string[] | string;
+                };
                 schema?: JsonSchema;
                 style?: {
                     backgroundColor?: string;
