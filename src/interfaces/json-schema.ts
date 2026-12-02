@@ -41,14 +41,20 @@ export interface JsonSchema extends JSONSchema7 {
     mediaTypes?: string[];
     propertyOrder?: string[];
     enumNames?: string[];
+    /**
+     * Custom keyword for `display.ranges` schemas: applies to the number of
+     * calendar days between today and a date value (negative when past)
+     */
+    daysFromNow?: JsonSchema;
     display?: {
-        icon?: { fontAwesome?: string[] | string };
+        icon?: { color?: string; fontAwesome?: string[] | string };
         numberFormat?: {
             maximumFractionDigits?: number;
             minimumFractionDigits?: number;
         };
         ranges?: {
             displayValue?: any;
+            icon?: { color?: string; fontAwesome?: string[] | string };
             schema?: JsonSchema;
             style?: { backgroundColor?: string; color?: string };
         }[];
